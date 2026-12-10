@@ -16,17 +16,17 @@ from PySide6.QtWidgets import (
     QStackedWidget, QStatusBar, QVBoxLayout, QWidget,
 )
 
-from app_data import APP_ICON_PATH, CURRICULUM_DATA, DEFAULT_SETTINGS, DISPLAY_RESOLUTIONS, SAVE_FILE, make_stylesheet
+from .app_data import APP_ICON_PATH, CURRICULUM_DATA, DEFAULT_SETTINGS, DISPLAY_RESOLUTIONS, SAVE_FILE, make_stylesheet
 
-from dashboard_widgets import GradeSimulationWidget, YearRecapWidget
+from .dashboard_widgets import GradeSimulationWidget, YearRecapWidget
 
-from grade_widgets import YearTabWidget
+from .grade_widgets import YearTabWidget
 
-from settings_dialog import SettingsDialog
-from ui_icons import IconButton
-from update_checker import ReleaseChecker, load_current_version
-from update_installer import InstallerDownload, is_inno_installation
-from window_titlebar import WindowTitleBar
+from .settings_dialog import SettingsDialog
+from .ui_icons import IconButton
+from .update_checker import ReleaseChecker, load_current_version
+from .update_installer import InstallerDownload, is_inno_installation
+from .window_titlebar import WindowTitleBar
 
 
 PROJECT_URL = "https://github.com/kayzexiv-droid/GradeIPSI"

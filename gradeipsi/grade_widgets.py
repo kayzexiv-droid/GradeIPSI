@@ -6,7 +6,7 @@ from PySide6.QtGui import QDoubleValidator, QIntValidator, QKeySequence, QShortc
 
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QHBoxLayout, QGridLayout, QLabel, QLineEdit, QFrame, QScrollArea, QComboBox, QSizePolicy, QTabWidget
 
-from app_data import DEFAULT_SETTINGS, MODULE_STATUSES, calculate_weighted_metrics
+from .app_data import DEFAULT_SETTINGS, MODULE_STATUSES, calculate_weighted_metrics
 
 
 class KpiTile(QFrame):

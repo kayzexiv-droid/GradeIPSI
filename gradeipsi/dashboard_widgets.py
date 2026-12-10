@@ -6,9 +6,9 @@ from PySide6.QtGui import QBrush, QColor, QDoubleValidator, QFont, QPainter, QPe
 
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QHBoxLayout, QBoxLayout, QGridLayout, QLabel, QLineEdit, QFrame, QScrollArea, QPushButton, QComboBox, QDoubleSpinBox, QSizePolicy, QTableWidget, QTableWidgetItem, QHeaderView, QAbstractItemView
 
-from app_data import CURRICULUM_DATA, DEFAULT_SETTINGS, MODULE_STATUSES, calculate_weighted_metrics
+from .app_data import CURRICULUM_DATA, DEFAULT_SETTINGS, MODULE_STATUSES, calculate_weighted_metrics
 
-from grade_widgets import KpiTile, BlockCardWidget
+from .grade_widgets import KpiTile, BlockCardWidget
 
 
 class RadarChartWidget(QWidget):

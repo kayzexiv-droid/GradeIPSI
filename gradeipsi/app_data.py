@@ -242,7 +242,7 @@ SAVE_FILE = os.path.join(APP_DATA_DIR, "notes_data.json")
 
 MODULE_STATUSES = ("Pas commencé", "En cours", "Terminé")
 
-APP_ICON_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "PyPrint.ico")
+APP_ICON_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "PyPrint.ico")
 
 DISPLAY_RESOLUTIONS = {
     "Automatique": None,

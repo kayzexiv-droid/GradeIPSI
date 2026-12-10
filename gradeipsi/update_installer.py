@@ -9,7 +9,7 @@ import sys
 from PySide6.QtCore import QFile, QIODevice, QObject, QTemporaryDir, QUrl, Signal
 from PySide6.QtNetwork import QNetworkAccessManager, QNetworkReply, QNetworkRequest
 
-from update_checker import INSTALLER_NAME
+from .update_checker import INSTALLER_NAME
 
 
 UPDATE_ERROR_ARGUMENT = "--gradeipsi-update-error="

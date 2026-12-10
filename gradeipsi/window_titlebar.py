@@ -3,7 +3,7 @@
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QApplication, QHBoxLayout, QLabel, QMenuBar, QWidget
 
-from ui_icons import IconButton
+from .ui_icons import IconButton
 
 
 class WindowControlButton(IconButton):

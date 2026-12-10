@@ -47,7 +47,9 @@ class ReleaseInstaller:
 
 def load_current_version():
     app_directory = getattr(
-        sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__))
+        sys,
+        "_MEIPASS",
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
     )
     version_path = os.path.join(app_directory, "version.txt")
     try:

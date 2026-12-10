@@ -124,6 +124,8 @@ python -m pip install PySide6
 python main.py
 ```
 
+Le lancement par paquet est aussi disponible avec `python -m gradeipsi`.
+
 Si l'activation de l'environnement virtuel est bloquée, appelez directement
 son interpréteur :
 
@@ -235,6 +237,12 @@ Pour lancer l'application pendant le développement, installez PySide6 dans
 l'environnement Python puis exécutez `python main.py` depuis la racine du
 projet.
 
+Les tests de calculs s'exécutent depuis la racine avec
+`python -m unittest discover -s tests`. Ils n'ouvrent pas l'interface et
+n'utilisent pas les données personnelles. Le test des métriques annuelles
+nécessite PySide6 ; il est ignoré si cette dépendance est absente.
+Le fichier peut aussi être lancé directement avec `python tests/test_calculs.py`.
+
 La configuration PyInstaller est fournie dans `GradeIPSI.spec`. Pour créer la
 version Windows depuis un environnement où PySide6 et PyInstaller sont
 installés :
@@ -259,14 +267,18 @@ installation Windows existante créée par Inno Setup.
 
 | Fichier | Rôle |
 | --- | --- |
-| `main.py` | Point d'entrée de l'application Qt |
-| `app_window.py` | Fenêtre principale, menus, sauvegarde, export et historique |
-| `app_data.py` | Maquette IPSI, paramètres par défaut, calculs et styles |
-| `grade_widgets.py` | Saisie des notes, cartes de blocs et synthèses annuelles |
-| `dashboard_widgets.py` | Tableau de bord annuel, graphiques et simulateur |
-| `settings_dialog.py` | Dialogue des préférences |
-| `update_checker.py` | Vérification des releases GitHub |
-| `update_installer.py` | Téléchargement, vérification et installation de la mise à jour |
+| `main.py` | Lanceur compatible à la racine du projet |
+| `gradeipsi/__main__.py` | Point d'entrée de l'application Qt (`python -m gradeipsi`) |
+| `gradeipsi/app_window.py` | Fenêtre principale, menus, sauvegarde, export et historique |
+| `gradeipsi/app_data.py` | Maquette IPSI, paramètres par défaut, calculs et styles |
+| `gradeipsi/grade_widgets.py` | Saisie des notes, cartes de blocs et synthèses annuelles |
+| `gradeipsi/dashboard_widgets.py` | Tableau de bord annuel, graphiques et simulateur |
+| `gradeipsi/settings_dialog.py` | Dialogue des préférences |
+| `gradeipsi/ui_icons.py`, `gradeipsi/window_titlebar.py` | Icônes et barre de titre |
+| `gradeipsi/update_checker.py` | Vérification des releases GitHub |
+| `gradeipsi/update_installer.py` | Téléchargement, vérification et installation de la mise à jour |
+| `gradeipsi/__init__.py` | Déclaration du paquet applicatif |
+| `tests/test_calculs.py` | Tests indépendants des calculs de notes et d'ECTS |
 | `version.txt` | Version lue par le vérificateur de mises à jour |
 | `GradeIPSI.spec` | Configuration de construction PyInstaller |
 

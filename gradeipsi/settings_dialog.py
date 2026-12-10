@@ -4,7 +4,7 @@ from PySide6.QtGui import QColor, QFont
 
 from PySide6.QtWidgets import QVBoxLayout, QLabel, QPushButton, QComboBox, QDialog, QFormLayout, QFontComboBox, QSpinBox, QDoubleSpinBox, QDialogButtonBox, QColorDialog, QCheckBox
 
-from app_data import DISPLAY_RESOLUTIONS
+from .app_data import DISPLAY_RESOLUTIONS
 
 
 class SettingsDialog(QDialog):
